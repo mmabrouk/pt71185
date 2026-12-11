@@ -1,0 +1,1 @@
+{"client_id": "https://cdn.jsdelivr.net/gh/mmabrouk/pt71185/client2.json", "client_name": "pentest-71185", "redirect_uris": ["https://cdn.jsdelivr.net/cb"], "grant_types": ["authorization_code"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
